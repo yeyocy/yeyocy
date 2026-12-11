@@ -2,13 +2,13 @@
 
 > **2027 届法学本科｜AI 产品经理 / AI 策略运营 / Agent 评测方向**  
 > 🌐 **在线交互作品集（免登录直达）**：**[https://yeyocy.github.io](https://yeyocy.github.io)**  
-> 📦 **全量项目代码库**：[ContractAgent v4 桌面端](https://github.com/yeyocy/ContractAgent) ｜ [13 个可运行工程合集](https://github.com/yeyocy/yeyocy.github.io)
+> 📦 **全量项目代码库**：[ContractAgent v4 桌面端](https://github.com/yeyocy/ContractAgent) ｜ [14 个可运行工程合集](https://github.com/yeyocy/yeyocy.github.io)
 
-我的核心方法论不是「套壳做聊天框」，而是**用工程与评测方法解决 AI 在真实业务与合规场景里最不可靠的环节**——钱不能算错、法条不能编、隐私不能裸奔、策略要能算账、多轮对话不能漂移。以下 **14 个独立项目（190+ 项自动化单测）** 均可直接在线体验或本地一条命令复现。
+我的核心方法论不是「套壳做聊天框」，而是**用工程与评测方法解决 AI 在真实业务与合规场景里最不可靠的环节**——钱不能算错、法条不能编、隐私不能裸奔、策略要能算账、多轮对话不能漂移。以下 **15 个独立项目（230+ 项自动化单测）** 均可直接在线体验或本地一条命令复现。
 
 ---
 
-## 一、置顶推荐：4 个可直接体验的旗舰作品
+## 一、置顶推荐：5 个可直接体验的旗舰作品
 
 ### ★ 旗舰桌面端｜[ContractAgent v4 · 企业合同智能审查台](https://github.com/yeyocy/ContractAgent)
 - **解决痛点**：法务/业务想用大模型审合同，但企业绝不允许把真实主体、金额、日期裸奔发上云。
@@ -30,9 +30,14 @@
 - **核心创意**：0 号用户 Dogfooding 闭环——内置 **18 类 JD 高危坑位排雷 + 10 项硬门槛抽取 + 5 维能力雷达 + 分岗简历选版推荐**、**AI 味浓度 0–100 诊断台**、**90 条脱敏实战投递 A/B 漏斗** 与 **120 条 27 届本科友好校招雷达**。
 - **实跑指标**：40 条 JD 排雷召回 `100%`（Holdout 泛化 `80%`）、优质岗误报 `0%`；去 AI 味话术转化提升 `+28.9pp`（`p=0.007` 显著）；**37/37 单测通过**（内置全目录零 PII 隐私扫描）。
 
+### ▶ 14｜[黄金 3 秒实验室（HookLab）· 短视频/短剧逐秒留存诊断与 AIGC 分镜 A/B 模拟器](https://yeyocy.github.io/14-hook-lab/web/index.html)
+- **在线秒玩（4 大模块联动）**：[点此直接诊断脚本与生成分镜](https://yeyocy.github.io/14-hook-lab/web/index.html) ｜ [源码与 README](https://github.com/yeyocy/yeyocy.github.io/tree/main/14-hook-lab)
+- **核心创意**：针对快手星芒/抖音/小红书前 3–8 秒生死线痛点——**0–30s SVG 逐秒留存 X 光片与红色断崖归因** + **4 种开篇结构 A/B 双曲线改装对比（含 10 万曝光有效 VV 与分账增量公式）** + **可灵/即梦中英文 AIGC 分镜 Prompt 一键导出**。
+- **实跑指标**：60 条 5 垂类主集分类准确率 `91.7%`、Spearman ρ `0.828`、断崖归因 `94.4%`；12 条独立 Holdout 准确率 `91.7%`、ρ `0.911`；**44/44 单测通过** + 1,127 项 Python↔JS 跨语言对齐。
+
 ---
 
-## 二、全部 14 个项目索引总表
+## 二、全部 15 个项目索引总表
 
 | 编号 | 项目名称 | 方向 | 核心量化结果 | 直达入口 |
 |---|---|---|---|---|
@@ -40,6 +45,7 @@
 | **11** | **破绽法庭（Courtroom Bluff）** | C 端 AI 交互 / Agent 评测 | 3 案可通关 / 漂移·矛盾·剧透 **0%** / 39 单测 | [▶ 在线玩](https://yeyocy.github.io/11-courtroom-bluff/web/index.html) · [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/11-courtroom-bluff) |
 | **12** | **灰产攻防实验室（PolicyWar）** | 平台治理 / 风控策略 | 召回 **+68.3pp** / 误杀 **1.7%** / 净 GMV **+52 万/天** / 56 单测 | [▶ 在线玩](https://yeyocy.github.io/12-policy-war/web/index.html) · [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/12-policy-war) |
 | **13** | **OfferRadar** | AI 应用 / 增长漏斗 | 18 类排雷 / AI 味诊断 / A/B **p=0.007** / 37 单测 | [▶ 在线玩](https://yeyocy.github.io/13-offer-radar/web/index.html) · [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/13-offer-radar) |
+| **14** | **黄金 3 秒实验室（HookLab）** | 内容增长 / AIGC 短剧分镜 | 留存诊断 **91.7%** / ρ **0.828** / 可灵分镜导出 / 44 单测 | [▶ 在线玩](https://yeyocy.github.io/14-hook-lab/web/index.html) · [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/14-hook-lab) |
 | **01** | 合同风险审查基线 | 法律科技 / 规则引擎 | 条款切分 + 法条标注 / 召回 **76.2%** / 准确 100% | [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/01-contract-risk) |
 | **02** | 法律 AI 回答评测器 | AI 评测体系 | 引用/推理/立场/越权四维体检 / **8/8** 回归 | [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/02-legal-eval) |
 | **03** | 声明式工作流编排 | Workflow / DAG | Skill 契约 + 失败降级 / 10 Skill / 3 流程 | [源码](https://github.com/yeyocy/yeyocy.github.io/tree/main/03-legal-workflow) |
